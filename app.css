@@ -7,8 +7,6 @@
 :root {
   --my-color: rgb(250, 88, 115);
   --my-color-mahv: rgba(250, 88, 115, 0.555);
-  --no-color: gray;
-  --no-color-mahv: rgba(128, 128, 128, 0.336);
 }
 
 @font-face {
